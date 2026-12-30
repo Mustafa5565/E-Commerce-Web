@@ -3,7 +3,7 @@ import axios from 'axios'
 import { useEffect } from 'react'
 import Header from '../components/Header.jsx'
 
-import './Homepage.css'
+import './homepage.css'
 
 const Homepage = () => {
 
